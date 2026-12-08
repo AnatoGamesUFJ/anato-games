@@ -1,0 +1,345 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-sans: var(--font-sans);
+    --font-mono: var(--font-geist-mono);
+    --font-heading: var(--font-sans);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+
+    /* Identidade "prancha de atlas" (tela inicial, cabeçalho, rodapé) */
+    --font-display: var(--font-display-src), Georgia, serif;
+    --font-grotesk: var(--font-grotesk-src), system-ui, sans-serif;
+    --color-paper: var(--atlas-paper);
+    --color-plate: var(--atlas-plate);
+    --color-ink: var(--atlas-ink);
+    --color-ink-soft: var(--atlas-ink-soft);
+    --color-rule: var(--atlas-rule);
+    --color-brand: var(--atlas-brand);
+    --color-pointer: var(--atlas-pointer);
+    --color-on-brand: var(--atlas-on-brand);
+
+    /* Moldura de imagem: sempre branca, porque as imagens dos termos têm
+       fundo branco embutido e não mudam com o tema */
+    --color-photo: var(--atlas-photo);
+
+    /* Estados (acerto, erro, pontuação, destaque) */
+    --color-success: var(--atlas-success);
+    --color-success-soft: var(--atlas-success-soft);
+    --color-success-line: var(--atlas-success-line);
+    --color-danger: var(--atlas-danger);
+    --color-danger-soft: var(--atlas-danger-soft);
+    --color-danger-line: var(--atlas-danger-line);
+    --color-gold: var(--atlas-gold);
+    --color-highlight: var(--atlas-highlight);
+    --color-on-highlight: var(--atlas-on-highlight);
+    --color-on-accent: var(--atlas-on-accent);
+    --color-scrim: var(--atlas-scrim);
+
+    /* Botão de ação dos modais diários */
+    --color-action: var(--atlas-action);
+    --color-action-hover: var(--atlas-action-hover);
+    --color-on-action: var(--atlas-on-action);
+
+    /* Cartas do jogo da memória */
+    --color-memo-back: var(--atlas-memo-back);
+    --color-memo-back-hover: var(--atlas-memo-back-hover);
+    --color-memo-edge: var(--atlas-memo-edge);
+    --color-on-memo: var(--atlas-on-memo);
+}
+
+:root {
+    /* Tema claro */
+    --atlas-paper: #f1f4f3;
+    --atlas-plate: #ffffff;
+    --atlas-ink: #0f2e38;
+    --atlas-ink-soft: #4b656e;
+    --atlas-rule: #cbd6d5;
+    --atlas-brand: #05546f;
+    --atlas-on-brand: #ffffff;
+    --atlas-pointer: #e1251b;
+    --atlas-grid: rgba(5, 84, 111, 0.07);
+    --atlas-grid-strong: rgba(5, 84, 111, 0.13);
+    --atlas-photo: #ffffff;
+
+    --atlas-success: #15803d;
+    --atlas-success-soft: #dcfce7;
+    --atlas-success-line: #4ade80;
+    --atlas-danger: #b91c1c;
+    --atlas-danger-soft: #fee2e2;
+    --atlas-danger-line: #f87171;
+    --atlas-gold: #ca8a04;
+    --atlas-highlight: #fef9c3;
+    --atlas-on-highlight: #713f12;
+    --atlas-on-accent: #0f2e38;
+    --atlas-scrim: rgba(2, 6, 23, 0.5);
+
+    --atlas-action: #4f46e5;
+    --atlas-action-hover: #4338ca;
+    --atlas-on-action: #ffffff;
+
+    --atlas-memo-back: #05546f;
+    --atlas-memo-back-hover: #0b6d8f;
+    --atlas-memo-edge: #0f2e38;
+    --atlas-memo-shadow: rgba(15, 46, 56, 0.18);
+    --atlas-on-memo: #ffffff;
+
+    /* Cores de identidade (iguais nos dois temas): ladrilhos dos jogos na
+       estante e medalhas do ranking. Texto sobre elas usa --atlas-on-accent */
+    --game-memoria: #786ff4;
+    --game-caca-palavras: #1ce0c9;
+    --game-forca: #ff5a67;
+    --game-queda: #ffb443;
+    --medal-gold: #f2c94c;
+    --medal-silver: #cdd5db;
+    --medal-bronze: #d9a066;
+}
+
+.dark {
+    /* Tema escuro: mesma "prancha de atlas", invertida para papel escuro */
+    --atlas-paper: #0e1a1e;
+    --atlas-plate: #15262b;
+    --atlas-ink: #e3ecea;
+    --atlas-ink-soft: #9db2b8;
+    --atlas-rule: #2a3f45;
+    --atlas-brand: #4fb3d4;
+    --atlas-on-brand: #0b171a;
+    --atlas-pointer: #ff5a4f;
+    --atlas-grid: rgba(79, 179, 212, 0.06);
+    --atlas-grid-strong: rgba(79, 179, 212, 0.11);
+    --atlas-photo: #ffffff;
+
+    --atlas-success: #4ade80;
+    --atlas-success-soft: #0f2e1d;
+    --atlas-success-line: #22663f;
+    --atlas-danger: #f87171;
+    --atlas-danger-soft: #3b1517;
+    --atlas-danger-line: #7a2a2a;
+    --atlas-gold: #facc15;
+    --atlas-highlight: #3d3510;
+    --atlas-on-highlight: #fde68a;
+    --atlas-on-accent: #0f2e38;
+    --atlas-scrim: rgba(0, 0, 0, 0.65);
+
+    --atlas-action: #818cf8;
+    --atlas-action-hover: #a5b4fc;
+    --atlas-on-action: #11112b;
+
+    --atlas-memo-back: #155c74;
+    --atlas-memo-back-hover: #1d6d88;
+    --atlas-memo-edge: #2a7c97;
+    --atlas-memo-shadow: rgba(0, 0, 0, 0.45);
+    --atlas-on-memo: #ffffff;
+}
+
+button {
+    cursor: pointer;
+}
+
+.page-shell {
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 0rem;
+    color: var(--foreground);
+}
+
+.game-grid-background {
+    background-color: var(--atlas-paper);
+    background-image:
+        linear-gradient(var(--atlas-grid-strong) 1px, transparent 1px),
+        linear-gradient(90deg, var(--atlas-grid-strong) 1px, transparent 1px),
+        linear-gradient(var(--atlas-grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--atlas-grid) 1px, transparent 1px);
+    background-size:
+        120px 120px,
+        120px 120px,
+        24px 24px,
+        24px 24px;
+    background-position: -1px -1px;
+}
+
+.perspective-1000 {
+    perspective: 1000px;
+}
+
+.preserve-3d {
+    transform-style: preserve-3d;
+}
+
+.backface-hidden {
+    backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+    transform: rotateY(180deg);
+}
+
+/* Jogo da memória: sombra "de papel" deslocada para baixo, como os cartões
+   do Queda */
+.memo-sombra {
+    box-shadow: 0 5px 0 -2px var(--atlas-memo-shadow);
+}
+
+.shadow-lg {
+    box-shadow:
+        0 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.grid-cols-6 > * {
+    aspect-ratio: 1 / 1;
+}
+
+.grid-cols-4 > * {
+    aspect-ratio: 1 / 1;
+}
+
+.grid-cols-2 > * {
+    aspect-ratio: 1 / 1;
+}
+
+:root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.922 0 0);
+    --input: oklch(0.922 0 0);
+    --ring: oklch(0.708 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+    --background: var(--atlas-paper);
+    --foreground: var(--atlas-ink);
+    --card: var(--atlas-plate);
+    --card-foreground: var(--atlas-ink);
+    --popover: var(--atlas-plate);
+    --popover-foreground: var(--atlas-ink);
+    --primary: var(--atlas-ink);
+    --primary-foreground: var(--atlas-paper);
+    --secondary: #1d3238;
+    --secondary-foreground: var(--atlas-ink);
+    --muted: #1d3238;
+    --muted-foreground: var(--atlas-ink-soft);
+    --accent: #1d3238;
+    --accent-foreground: var(--atlas-ink);
+    --destructive: var(--atlas-danger);
+    --border: var(--atlas-rule);
+    --input: var(--atlas-rule);
+    --ring: var(--atlas-brand);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --sidebar: var(--atlas-plate);
+    --sidebar-foreground: var(--atlas-ink);
+    --sidebar-primary: var(--atlas-brand);
+    --sidebar-primary-foreground: var(--atlas-on-brand);
+    --sidebar-accent: #1d3238;
+    --sidebar-accent-foreground: var(--atlas-ink);
+    --sidebar-border: var(--atlas-rule);
+    --sidebar-ring: var(--atlas-brand);
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+    html {
+        @apply font-sans;
+    }
+}
+
+/* Barras de rolagem e controles nativos acompanham o tema */
+:root {
+    color-scheme: light;
+}
+.dark {
+    color-scheme: dark;
+}
+
+/* Troca de tema animada (BotaoTema): o recorte circular é feito via JS,
+   então as animações padrão do View Transitions ficam desligadas */
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+}
+
+/* Duração e recorte inicial definidos pelo AnimatedThemeToggler durante a troca */
+html[data-magicui-theme-vt="active"]::view-transition-group(root) {
+    animation-duration: var(--magicui-theme-toggle-vt-duration, 400ms);
+}
+html[data-magicui-theme-vt="active"]::view-transition-new(root) {
+    clip-path: var(--magicui-theme-vt-clip-from);
+}

@@ -1,0 +1,219 @@
+.wsg-container {
+    --wsg-accent: #2f7d5f;
+    --wsg-on-accent: #ffffff;
+    --wsg-found: #a8e6c1;
+    --wsg-on-found: #1b4332;
+    --wsg-selected: #ffe08a;
+    --wsg-on-selected: #333333;
+    --wsg-grid: #e5e5e5;
+    --wsg-grid-border: #d0d0d0;
+    --wsg-cell: var(--atlas-plate);
+    --wsg-cell-ink: #333333;
+    --wsg-miss: var(--atlas-danger);
+    font-family:
+        system-ui,
+        -apple-system,
+        sans-serif;
+    user-select: none;
+
+    /* Tela cheia: cobre a casca (GameShell) para o header ocupar toda a largura */
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.wsg-layout {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+    max-width: 960px;
+    /* Centraliza só na horizontal e fica no topo: se o conteúdo abaixo mudar de
+       altura (feedback, vitória), a grade não muda de posição. */
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+    box-sizing: border-box;
+}
+
+.wsg-restart-button {
+    cursor: pointer;
+    border: none;
+    background: var(--wsg-accent);
+    color: var(--wsg-on-accent);
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-top: 0.75rem;
+}
+
+.wsg-grid {
+    display: grid;
+    gap: 2px;
+    background: var(--wsg-grid);
+    border: 2px solid var(--wsg-grid-border);
+    border-radius: 8px;
+    padding: 6px;
+    aspect-ratio: 1 / 1;
+    /* Nunca maior que a tela (largura ou altura), no máximo 620px */
+    width: min(100%, 620px, calc(100dvh - 11rem));
+    flex: 0 1 auto;
+    box-sizing: border-box;
+    container-type: inline-size;
+    /* Arrastar no grid seleciona palavras em vez de rolar a página */
+    touch-action: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+}
+
+.wsg-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    background: var(--wsg-cell);
+    font-size: clamp(8px, 2.4cqw, 15px);
+    min-width: 0;
+    font-weight: 600;
+    color: var(--wsg-cell-ink);
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background-color 0.1s ease;
+}
+
+.wsg-cell--selected {
+    background: var(--wsg-selected);
+    color: var(--wsg-on-selected);
+}
+
+.wsg-cell--found {
+    background: var(--wsg-found);
+    color: var(--wsg-on-found);
+}
+
+.wsg-word-list {
+    flex: 0 0 220px;
+    min-width: 200px;
+    padding: 1rem;
+    border: 1.5px solid var(--atlas-ink);
+    border-radius: 1.5rem;
+    background: var(--atlas-plate);
+    color: var(--atlas-ink);
+}
+
+.wsg-word-list h3 {
+    margin-top: 0;
+}
+
+.wsg-word-list ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.wsg-word-list li {
+    padding: 0.35rem 0.6rem;
+    border-radius: 6px;
+    border: 1px solid color-mix(in srgb, var(--atlas-ink) 50%, transparent);
+    background: var(--atlas-plate);
+    font-size: 0.9rem;
+}
+
+.wsg-word--found {
+    background: var(--wsg-found);
+    color: var(--wsg-on-found);
+    text-decoration: line-through;
+}
+
+.wsg-feedback {
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+.wsg-feedback-slot {
+    display: flow-root;
+    min-height: 4.5rem;
+}
+
+.wsg-feedback--miss {
+    color: var(--wsg-miss);
+}
+
+.wsg-feedback--win {
+    color: var(--wsg-accent);
+}
+
+/* Tema escuro: grade e células escuras, marcações mais fechadas */
+.dark .wsg-container {
+    --wsg-accent: #3fa57e;
+    --wsg-on-accent: #0b171a;
+    --wsg-found: #1f5a3d;
+    --wsg-on-found: #c9f5da;
+    --wsg-selected: #7a6420;
+    --wsg-on-selected: #fff6d6;
+    --wsg-grid: #0b171a;
+    --wsg-grid-border: var(--atlas-rule);
+    --wsg-cell-ink: var(--atlas-ink);
+}
+
+/* Mobile — precisa ficar no FIM do arquivo para sobrescrever as regras base */
+@media (max-width: 640px) {
+    .wsg-layout {
+        gap: 0.35rem;
+        padding: 0.4rem;
+    }
+
+    /* Header mobile = 2.75rem; reserva ~5rem para a lista de palavras e feedback */
+    .wsg-grid {
+        width: min(100%, calc(100dvh - 2.75rem - 5.5rem));
+        padding: 3px;
+        gap: 1px;
+    }
+
+    .wsg-word-list {
+        flex: 1 1 100%;
+        min-width: 0;
+    }
+
+    .wsg-word-list h3 {
+        display: none;
+    }
+
+    /* Palavras lado a lado, quebrando linha quando não couber */
+    .wsg-word-list ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.2rem;
+    }
+
+    .wsg-word-list li {
+        padding: 0.1rem 0.35rem;
+        font-size: 0.6rem;
+        line-height: 1.2;
+        border-radius: 4px;
+    }
+
+    .wsg-feedback {
+        margin-top: 0.25rem;
+        font-size: 0.75rem;
+        text-align: center;
+    }
+
+    .wsg-feedback-slot {
+        min-height: 1.75rem;
+    }
+
+    .wsg-restart-button {
+        margin-top: 0.4rem;
+    }
+}

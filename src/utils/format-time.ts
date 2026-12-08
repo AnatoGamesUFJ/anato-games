@@ -1,0 +1,9 @@
+// utils/format-time.ts
+//
+// Formata segundos como "MM:SS" — usado pelos contadores de tempo dos jogos.
+
+export function formatTime(totalSeconds: number): string {
+  const m = Math.floor(totalSeconds / 60);
+  const s = totalSeconds % 60;
+  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}

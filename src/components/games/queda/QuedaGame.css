@@ -1,0 +1,209 @@
+/* Queda Anatômica: campo em papel milimetrado, chão hachurado como em
+   desenho técnico e as animações de resposta (acerto, erro, queda). */
+
+.queda {
+    /* Laranja do jogo (mesma cor do ícone na estante): igual nos dois temas */
+    --queda-acento: var(--game-queda);
+    --queda-acerto: #1f9d55;
+    --queda-perigo: var(--atlas-pointer);
+    --queda-papel: var(--atlas-paper);
+    --queda-grade: var(--atlas-grid);
+    --queda-grade-forte: var(--atlas-grid-strong);
+    --queda-chao: var(--atlas-plate);
+    --queda-hachura: rgba(15, 46, 56, 0.16);
+    --queda-sombra: rgba(15, 46, 56, 0.18);
+}
+
+.dark .queda {
+    --queda-acerto: #34c472;
+    --queda-hachura: rgba(227, 236, 234, 0.12);
+    --queda-sombra: rgba(0, 0, 0, 0.45);
+}
+
+/* Campo: grade de 24 px com linha mais forte a cada 5 casas. O vermelho do
+   chão sobe conforme a imagem desce (--queda-p, de 0 a 1, escrito a cada
+   quadro pelo FallingImage). */
+.queda-campo {
+    --queda-p: 0;
+    background-color: var(--queda-papel);
+    background-image:
+        linear-gradient(
+            to top,
+            color-mix(
+                in srgb,
+                var(--queda-perigo) calc(var(--queda-p) * var(--queda-p) * 22%),
+                transparent
+            ),
+            transparent 45%
+        ),
+        linear-gradient(var(--queda-grade-forte) 1px, transparent 1px),
+        linear-gradient(90deg, var(--queda-grade-forte) 1px, transparent 1px),
+        linear-gradient(var(--queda-grade) 1px, transparent 1px),
+        linear-gradient(90deg, var(--queda-grade) 1px, transparent 1px);
+    background-size:
+        100% 100%,
+        120px 120px,
+        120px 120px,
+        24px 24px,
+        24px 24px;
+    background-position: 0 0, -1px -1px, -1px -1px, -1px -1px, -1px -1px;
+}
+
+/* Chão: linha de tinta com hachura diagonal embaixo */
+.queda-chao {
+    border-top: 3px solid var(--atlas-ink);
+    background-color: var(--queda-chao);
+    background-image: repeating-linear-gradient(
+        -45deg,
+        var(--queda-hachura) 0 1.5px,
+        transparent 1.5px 9px
+    );
+    transition: border-color 150ms;
+}
+
+.queda-chao[data-impacto="true"] {
+    border-top-color: var(--queda-perigo);
+    animation: queda-tremor 260ms ease-out;
+}
+
+/* Cartão que cai */
+.queda-cartao {
+    border: 1.5px solid var(--atlas-ink);
+    box-shadow: 0 6px 0 -2px var(--queda-sombra);
+    will-change: top, transform;
+}
+
+.queda-cartao[data-errou="true"] {
+    border-color: var(--queda-perigo);
+    animation: shake 120ms ease-in-out 2;
+}
+
+/* Cartão que tocou o chão: amassa e fica vermelho */
+.queda-amassado {
+    transform-origin: bottom center;
+    animation: queda-amassa 420ms cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+
+/* Faíscas do acerto: cada ponto voa até (--dx, --dy) */
+.queda-faisca {
+    animation: queda-faisca 620ms cubic-bezier(0.15, 0.8, 0.3, 1) both;
+}
+
+.queda-pontos {
+    animation: queda-sobe 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.queda-aviso {
+    animation: queda-pop 260ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+
+.queda-coracao-perdido {
+    animation: queda-coracao 500ms ease-out both;
+}
+
+.animate-shake {
+    animation: shake 120ms ease-in-out 2;
+}
+
+@keyframes shake {
+    0%,
+    100% {
+        transform: none;
+    }
+    25% {
+        transform: translateX(-6px);
+    }
+    75% {
+        transform: translateX(6px);
+    }
+}
+
+@keyframes queda-amassa {
+    0% {
+        transform: scale(1, 1);
+    }
+    35% {
+        transform: scale(1.12, 0.82);
+    }
+    100% {
+        transform: scale(1, 1);
+    }
+}
+
+@keyframes queda-faisca {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(var(--dx), var(--dy)) scale(0.4);
+    }
+}
+
+@keyframes queda-sobe {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, 0) scale(0.7);
+    }
+    20% {
+        opacity: 1;
+        transform: translate(-50%, -12px) scale(1.1);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -64px) scale(1);
+    }
+}
+
+@keyframes queda-pop {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes queda-coracao {
+    0% {
+        transform: scale(1);
+    }
+    40% {
+        transform: scale(1.5);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes queda-tremor {
+    0%,
+    100% {
+        transform: none;
+    }
+    30% {
+        transform: translateY(2px);
+    }
+    60% {
+        transform: translateY(-1px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .queda-cartao[data-errou="true"],
+    .queda-chao[data-impacto="true"],
+    .queda-amassado,
+    .queda-faisca,
+    .queda-pontos,
+    .queda-aviso,
+    .queda-coracao-perdido,
+    .animate-shake {
+        animation: none;
+    }
+    .queda-faisca {
+        display: none;
+    }
+}
