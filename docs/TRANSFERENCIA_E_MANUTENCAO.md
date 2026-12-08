@@ -340,25 +340,14 @@ Quando alguém pedir pelo e-mail do projeto para apagar os seus dados:
    pessoa) → **Delete person** (marque a opção de apagar também os eventos).
 6. Responda à pessoa confirmando a exclusão.
 
-### 10.2 Remover a coluna antiga `tipo_conta`
-
-Pendente uma única vez, **depois** que a versão atual estiver em produção e o
-login tiver sido testado:
-
-```sql
-ALTER TABLE pessoa DROP COLUMN tipo_conta;
-```
-
-(É a migração `db/migrations/003_remover_tipo_conta.sql`.)
-
-### 10.3 Saída de um integrante
+### 10.2 Saída de um integrante
 
 1. Remova a pessoa de todos os serviços (GitHub, Vercel, TiDB, Google Cloud,
    PostHog) e do gerenciador de senhas.
 2. Tire o acesso ao painel: `UPDATE pessoa SET admin = 0 WHERE email = '...';`
 3. Se ela conhecia segredos, troque-os (seção 5).
 
-### 10.4 Algo quebrou depois de um deploy
+### 10.3 Algo quebrou depois de um deploy
 
 Na Vercel: *Deployments* → deploy anterior que funcionava → **Instant
 Rollback** (ou *Promote to Production*). O site volta na hora, sem mexer no

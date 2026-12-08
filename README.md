@@ -157,7 +157,7 @@ O esquema completo está em `db/schema.sql` (para um banco novo, rode esse arqui
 
 ## Como estender
 
-**Adicionar um termo anatômico:** acrescente uma entrada **no fim** de `src/games/content/termos.json`, com `id` estável, `display`, `dica` (opcional) e `imagem` (obrigatória, em `public/img/`). Nunca altere nem remova um `id` existente nem reordene a lista, porque o modo diário depende da ordem. Termos sem imagem são ignorados por todos os jogos. Lembre que a Memória no nível 5 usa 12 pares, então o catálogo precisa ter pelo menos 12 termos.
+**Adicionar um termo anatômico:** passo a passo completo, do upload da imagem no Vercel Blob ao commit, em [`docs/ADICIONAR_TERMOS_E_IMAGENS.md`](docs/ADICIONAR_TERMOS_E_IMAGENS.md). Em resumo: acrescente uma entrada **no fim** de `src/games/content/termos.json`, com `id` estável, `display` (só letras, até 24 sem contar espaços), `dica` (opcional) e `imagem` (obrigatória, URL do Vercel Blob). Nunca altere nem remova um `id` existente nem reordene a lista, porque o modo diário depende da ordem. O `npm test` valida o catálogo (`src/games/content/termos.test.ts`).
 
 **Adicionar um jogo:**
 

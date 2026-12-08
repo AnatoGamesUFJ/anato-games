@@ -6,6 +6,7 @@ Esta pasta reúne o planejamento acadêmico e operacional do Anato Games.
 
 - [Planejamento e roteiro de apresentação](./PLANEJAMENTO.md): contexto, evolução do projeto, roteiro da demonstração, cronograma, premissas e riscos.
 - [Backlog por épicos para o Trello](./BACKLOG_TRELLO.md): cartões, critérios de aceite, dependências e estimativas em horas.
+- [Como adicionar termos e imagens](./ADICIONAR_TERMOS_E_IMAGENS.md): preparar a imagem, subir no Vercel Blob, acrescentar o termo no catálogo, testar e publicar.
 - [Transferência de contas e rotinas de manutenção](./TRANSFERENCIA_E_MANUTENCAO.md): como passar GitHub, Vercel, TiDB, Google e PostHog para a conta do projeto e os professores, troca de segredos, ativação da coleta após o CEP e o que conferir todo mês, trimestre e ano.
 
 ## Convenção das estimativas

@@ -6,7 +6,9 @@
 // O caça-palavras gera as cartelas a partir destes termos
 // (components/games/caca-palavras/generateBoard.ts).
 //
-// Para adicionar um termo: acrescente uma entrada em termos.json.
+// Para adicionar um termo: acrescente uma entrada em termos.json (passo a
+// passo, inclusive o upload da imagem no Vercel Blob, em
+// docs/ADICIONAR_TERMOS_E_IMAGENS.md; o catálogo é validado por termos.test.ts).
 //   - `id` é estável: nunca altere nem remova um id existente, e acrescente
 //     novos termos sempre no FIM da lista (o modo diário vai depender da ordem).
 //   - `imagem` é OBRIGATÓRIA. Termos sem imagem são ignorados por todos os
@@ -22,7 +24,7 @@ export interface Termo {
   display: string;
   /** Dica opcional (usada na forca) */
   dica?: string;
-  /** Caminho da imagem em /public, ex: "/img/Img1.png". Obrigatória. */
+  /** URL da imagem no Vercel Blob (https://<store>.public.blob.vercel-storage.com/...). Obrigatória. */
   imagem: string;
 }
 
