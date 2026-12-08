@@ -33,7 +33,7 @@ function Footer2() {
             Termos
           </Link>
           <a
-            href="https://github.com/ThiagoAKAtrist/anato-games-prototipo"
+            href="https://github.com/AnatoGamesUFJ/anato-games"
             target="_blank"
             rel="noopener noreferrer"
             className={LINK}

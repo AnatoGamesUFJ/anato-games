@@ -93,7 +93,7 @@ projeto e os professores como *Owners*, e transferir o repositório para ela.
    *Settings* → *Git*). Se não, reconecte ao repositório no novo endereço.
 4. Em cada computador que trabalha no projeto, atualize o endereço:
    ```bash
-   git remote set-url origin git@github.com:<organizacao>/anato-games-prototipo.git
+   git remote set-url origin git@github.com:AnatoGamesUFJ/anato-games.git
    ```
    (o GitHub redireciona o endereço antigo por um tempo, mas não conte com isso.)
 
