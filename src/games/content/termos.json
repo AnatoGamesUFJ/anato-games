@@ -3,276 +3,276 @@
     "id": "tuberculo-conoide",
     "display": "Tubérculo Conóide",
     "dica": "Ponto de fixação ligamentar",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img1.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img1.png"
   },
   {
     "id": "fossa-do-olecrano",
     "display": "Fossa do Olécrano",
     "dica": "Depressão no úmero",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img2.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img2.png"
   },
   {
     "id": "espinha-da-escapula",
     "display": "Espinha da Escápula",
     "dica": "Crista óssea nas costas",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img3.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img3.png"
   },
   {
     "id": "olecrano",
     "display": "Olécrano",
     "dica": "Ponta do cotovelo",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img4.jpg"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img4.jpg"
   },
   {
     "id": "processo-estiloide-da-ulna",
     "display": "Processo Estiloide da Ulna",
     "dica": "Projeção do punho",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img5.jpg"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img5.jpg"
   },
   {
     "id": "tuberosidade-do-radio",
     "display": "Tuberosidade do Rádio",
     "dica": "Inserção do bíceps",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img6.jpg"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img6.jpg"
   },
   {
     "id": "primeiro-metacarpo",
     "display": "Primeiro Metacarpo",
     "dica": "Osso da mão",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img7.jpg"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img7.jpg"
   },
   {
     "id": "quinta-falange-distal",
     "display": "Quinta Falange Distal",
     "dica": "Osso da ponta do dedo",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img8.jpg"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img8.jpg"
   },
   {
     "id": "processo-coracoide",
     "display": "Processo Coracóide",
     "dica": "Projeção da escápula",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img9.jpg"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img9.jpg"
   },
   {
     "id": "tuberculo-maior-do-umero",
     "display": "Tubérculo Maior do Úmero",
     "dica": "Relevo ósseo do braço",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img10.jpg"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img10.jpg"
   },
   {
     "id": "cavidade-glenoidal",
     "display": "Cavidade Glenoidal",
     "dica": "Encaixe do ombro",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img11.jpg"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img11.jpg"
   },
   {
     "id": "colo-cirurgico",
     "display": "Colo Cirúrgico",
     "dica": "Região do úmero",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/ossos/Img12.jpg"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/ossos/Img12.jpg"
   },
   {
     "id": "abdutor-do-polegar",
     "display": "Abdutor do Polegar",
     "dica": "Movimento do polegar",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/abdutor-do-polegar.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/abdutor-do-polegar.png"
   },
   {
     "id": "anconeo",
     "display": "Ancôneo",
     "dica": "Extensão do cotovelo",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/anconeo.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/anconeo.png"
   },
   {
     "id": "biceps-braquial",
     "display": "Bíceps Braquial",
     "dica": "Flexão do cotovelo",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/biceps-braquial.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/biceps-braquial.png"
   },
   {
     "id": "braquial",
     "display": "Braquial",
     "dica": "Flexor do cotovelo",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/braquial.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/braquial.png"
   },
   {
     "id": "coraco-braquial",
     "display": "Coracobraquial",
     "dica": "Movimento do braço",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/coraco-braquial.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/coraco-braquial.png"
   },
   {
     "id": "deltoide",
     "display": "Deltoide",
     "dica": "Elevação do braço",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/deltoide.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/deltoide.png"
   },
   {
     "id": "extensor-curto-do-polegar",
     "display": "Extensor Curto do Polegar",
     "dica": "Extensão do polegar",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/extensor-curto-do-polegar.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/extensor-curto-do-polegar.png"
   },
   {
     "id": "extensor-dos-dedos",
     "display": "Extensor dos Dedos",
     "dica": "Extensão dos dedos",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/extensor-dos-dedos.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/extensor-dos-dedos.png"
   },
   {
     "id": "extensor-ulnar",
     "display": "Extensor Ulnar",
     "dica": "Movimento do punho",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/extensor-ulnar.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/extensor-ulnar.png"
   },
   {
     "id": "flexor-longo-do-polegar",
     "display": "Flexor Longo do Polegar",
     "dica": "Flexão do polegar",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/flexor-longo-do-polegar.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/flexor-longo-do-polegar.png"
   },
   {
     "id": "flexor-radial",
     "display": "Flexor Radial",
     "dica": "Flexão do punho",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/flexor-radial.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/flexor-radial.png"
   },
   {
     "id": "flexor-superficial-dos-dedos",
     "display": "Flexor Superficial dos Dedos",
     "dica": "Flexão dos dedos",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/flexor-superficial-dos-dedos.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/flexor-superficial-dos-dedos.png"
   },
   {
     "id": "flexor-ulnar",
     "display": "Flexor Ulnar",
     "dica": "Flexão do punho",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/flexor-ulnar.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/flexor-ulnar.png"
   },
   {
     "id": "infra-espinhal",
     "display": "Infraespinhal",
     "dica": "Rotação do ombro",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/infra-espinhal.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/infra-espinhal.png"
   },
   {
     "id": "latissimo-do-dorso",
     "display": "Latíssimo do Dorso",
     "dica": "Movimento do braço",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/latissimo-do-dorso.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/latissimo-do-dorso.png"
   },
   {
     "id": "levantador-da-escapula",
     "display": "Levantador da Escápula",
     "dica": "Elevação da escápula",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/levantador-da-escapula.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/levantador-da-escapula.png"
   },
   {
     "id": "obliquo-externo",
     "display": "Oblíquo Externo",
     "dica": "Rotação do tronco",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/obliquo-externo.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/obliquo-externo.png"
   },
   {
     "id": "obliquo-interno-do-abdome",
     "display": "Oblíquo Interno do Abdome",
     "dica": "Rotação do tronco",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/obliquo-interno-do-abdome.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/obliquo-interno-do-abdome.png"
   },
   {
     "id": "palmar-longo",
     "display": "Palmar Longo",
     "dica": "Flexão do punho",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/palmar-longo.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/palmar-longo.png"
   },
   {
     "id": "peitoral-maior",
     "display": "Peitoral Maior",
     "dica": "Movimento do braço",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/peitoral-maior.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/peitoral-maior.png"
   },
   {
     "id": "pronador-quadrado",
     "display": "Pronador Quadrado",
     "dica": "Rotação do antebraço",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/pronador-quadrado.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/pronador-quadrado.png"
   },
   {
     "id": "pronador-redondo",
     "display": "Pronador Redondo",
     "dica": "Rotação do antebraço",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/pronador-redondo.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/pronador-redondo.png"
   },
   {
     "id": "redondo-maior",
     "display": "Redondo Maior",
     "dica": "Movimento do braço",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/redondo-maior.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/redondo-maior.png"
   },
   {
     "id": "redondo-menor",
     "display": "Redondo Menor",
     "dica": "Rotação do ombro",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/redondo-menor.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/redondo-menor.png"
   },
   {
     "id": "reto-do-abdome",
     "display": "Reto do Abdome",
     "dica": "Flexão do tronco",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/reto-do-abdome.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/reto-do-abdome.png"
   },
   {
     "id": "romboide-maior",
     "display": "Romboide Maior",
     "dica": "Retração da escápula",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/romboide-maior.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/romboide-maior.png"
   },
   {
     "id": "romboide-menor",
     "display": "Romboide Menor",
     "dica": "Retração da escápula",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/romboide-menor.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/romboide-menor.png"
   },
   {
     "id": "serratil-anterior",
     "display": "Serrátil Anterior",
     "dica": "Movimento da escápula",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/serratil-anterior.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/serratil-anterior.png"
   },
   {
     "id": "serratil-posterior",
     "display": "Serrátil Posterior",
     "dica": "Movimento das costelas",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/serratil-posterior.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/serratil-posterior.png"
   },
   {
     "id": "supinador",
     "display": "Supinador",
     "dica": "Rotação do antebraço",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/supinador.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/supinador.png"
   },
   {
     "id": "supra-espinhal",
     "display": "Supraespinhal",
     "dica": "Elevação do braço",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/supra-espinhal.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/supra-espinhal.png"
   },
   {
     "id": "transverso-do-abdome",
     "display": "Transverso do Abdome",
     "dica": "Estabilização do tronco",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/transverso-do-abdome.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/transverso-do-abdome.png"
   },
   {
     "id": "trapezio",
     "display": "Trapézio",
     "dica": "Movimento da escápula",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/trapezio.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/trapezio.png"
   },
   {
     "id": "triceps-braquial",
     "display": "Tríceps Braquial",
     "dica": "Extensão do cotovelo",
-    "imagem": "https://tnxbq6btgwbncjdu.public.blob.vercel-storage.com/musculos/superiores/triceps-braquial.png"
+    "imagem": "https://y1bp0f7aayqnrbef.public.blob.vercel-storage.com/musculos/superiores/triceps-braquial.png"
   }
 ]
